@@ -147,6 +147,7 @@ def team_info():
 def get_standings():
     pass
 
+
 @app.get("/schedule?week=&team=")
 def get_schedule():
     pass
